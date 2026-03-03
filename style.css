@@ -1,0 +1,51 @@
+body {
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+#app {
+  width: 80%;
+}
+.container {
+  padding: 20px;
+  width: 100%;
+  border: 1px solid lightgray;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  display: inline-block;
+  background: #f1f1f1;
+  margin: 10px 0;
+}
+
+button {
+  padding: 14px 20px;
+  margin: 8px 0;
+  width: 100%;
+  background-color: #4caf50;
+  opacity: 0.9;
+}
+.buttons::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.signup,
+.cancel {
+  float: left;
+  width: 50%;
+  cursor: pointer;
+}
+
+.cancel {
+  background: #f44336;
+}
+
+.contenedor-form-gender, .contenedor-form-hobbies{
+    display: flex;
+    
+}
